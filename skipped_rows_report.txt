@@ -1,0 +1,100 @@
+SKIPPED ROWS REPORT
+Generated at: 2025-08-08T12:17:36.250Z
+Total skipped rows: 4
+
+=== Row 87 ===
+Reason: Row 87 skipped - Processing error: locator.selectOption: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('iframe[name="ServerIframe"]').contentFrame().locator('#TmdPcCodOrcam')[22m
+[2m    - locator resolved to <select id="TmdPcCodOrcam" onchange="TmdPcOrcam_Change(this)">…</select>[22m
+[2m  - attempting select option action[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m      - waiting 100ms[22m
+[2m    58 × waiting for element to be visible and enabled[22m
+[2m       - did not find some options[22m
+[2m     - retrying select option action[22m
+[2m       - waiting 500ms[22m
+
+Data: ["2401","11.1","Logistica","2401-22 - AMBEV FÁBRICA DE VIDROS PACOTE 02 BR3",948.3511700779991,"Logistica"]
+
+=== Row 102 ===
+Reason: Row 102 skipped - Processing error: locator.selectOption: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('iframe[name="ServerIframe"]').contentFrame().locator('#TmdPcCodOrcam')[22m
+[2m    - locator resolved to <select id="TmdPcCodOrcam" onchange="TmdPcOrcam_Change(this)">…</select>[22m
+[2m  - attempting select option action[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m    - waiting 20ms[22m
+[2m    - waiting for element to be visible and enabled[22m
+[2m    - did not find some options[22m
+[2m  - retrying select option action[22m
+[2m    - waiting 100ms[22m
+[2m    - waiting for element to be visible and enabled[22m
+[2m  - element was detached from the DOM, retrying[22m
+[2m    - locator resolved to <select id="TmdPcCodOrcam" onchange="TmdPcOrcam_Change(this)">…</select>[22m
+[2m  - attempting select option action[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m      - waiting 100ms[22m
+[2m    58 × waiting for element to be visible and enabled[22m
+[2m       - did not find some options[22m
+[2m     - retrying select option action[22m
+[2m       - waiting 500ms[22m
+
+Data: ["2401","11.3","Supervisor","2401-22 - AMBEV FÁBRICA DE VIDROS PACOTE 02 BR3",580.425294117647,"Coordenadores"]
+
+=== Row 132 ===
+Reason: Row 132 skipped - Processing error: locator.selectOption: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('iframe[name="ServerIframe"]').contentFrame().locator('#TmdPcCodOrcam')[22m
+[2m    - locator resolved to <select id="TmdPcCodOrcam" onchange="TmdPcOrcam_Change(this)">…</select>[22m
+[2m  - attempting select option action[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m      - waiting 100ms[22m
+[2m    58 × waiting for element to be visible and enabled[22m
+[2m       - did not find some options[22m
+[2m     - retrying select option action[22m
+[2m       - waiting 500ms[22m
+
+Data: ["3508","11.3","Supervisor","3508-24 - HOSPITAL DAS CLÍNICAS - ISOLAMENTO TÉRMICO - ADC 3294",174.1275882352941,"Coordenadores"]
+
+=== Row 160 ===
+Reason: Row 160 skipped - Processing error: locator.selectOption: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('iframe[name="ServerIframe"]').contentFrame().locator('#TmdPcCodOrcam')[22m
+[2m    - locator resolved to <select id="TmdPcCodOrcam" onchange="TmdPcOrcam_Change(this)">…</select>[22m
+[2m  - attempting select option action[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible and enabled[22m
+[2m      - did not find some options[22m
+[2m    - retrying select option action[22m
+[2m      - waiting 100ms[22m
+[2m    58 × waiting for element to be visible and enabled[22m
+[2m       - did not find some options[22m
+[2m     - retrying select option action[22m
+[2m       - waiting 500ms[22m
+
+Data: ["1610","11.1","Logistica","1610-21_BRACELL - COMERCIAL_REV1",49.252032277812845,"Logistica"]
+
